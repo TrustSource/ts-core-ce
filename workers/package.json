@@ -12,7 +12,7 @@
     "ae-cvss-calculator": "1.0.12",
     "axios": "1.20.0",
     "moment": "2.31.0",
-    "mongodb": "7.3.0",
+    "mongodb": "7.9.0",
     "semver": "7.8.4",
     "semver-sort": "1.0.0",
     "underscore": "1.13.8",
