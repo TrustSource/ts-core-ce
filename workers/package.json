@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "ae-cvss-calculator": "1.0.12",
-    "axios": "1.20.0",
+    "axios": "1.22.0",
     "moment": "2.31.0",
     "mongodb": "7.9.0",
     "semver": "7.8.6",
